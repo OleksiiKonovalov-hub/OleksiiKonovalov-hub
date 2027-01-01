@@ -2,9 +2,9 @@
 
 Operations, Energy & Risk Analyst based in Florence, Italy.
 
-25+ years across banking, business operations, industrial automation and energy systems — including energy-resource metering projects as an Eknis director and, later in business consulting, smaller energy metering, dispatching and energy-saving projects mostly for Ukraine's municipal sector (heat-energy companies, water utilities, housing and communal services), with one larger example of scale — SCADA dispatch-control implementation (PcVue, 100+ parameters monitored in real time) and participation in commissioning the first 6 MW stage, launched on schedule, of the 18 MW Ivankiv biomass power plant (€15.5 million EBRD financing; €25.9 million total project) — and operational / intelligence analysis (OSINT, GIS, multi-source reporting).
+30 years across banking, business operations, industrial automation and energy systems — including energy-resource metering projects as an Eknis director and, later in business consulting, smaller energy metering, dispatching and energy-saving projects mostly for Ukraine's municipal sector (heat-energy companies, water utilities, housing and communal services), with one larger example of scale — SCADA (supervisory control and data acquisition) dispatch-control implementation (PcVue, 100+ parameters monitored in real time) and participation in commissioning the first 6 MW (megawatt) stage, launched on schedule, of the 18 MW Ivankiv biomass power plant (€15.5 million EBRD (European Bank for Reconstruction and Development) financing; €25.9 million total project) — and operational / intelligence analysis (OSINT — open-source intelligence, GIS — geographic information systems, multi-source reporting).
 
-Now I apply that experience to data analytics and BI: Power BI, Excel, Power Query and DAX, with a focus on operations, energy, critical infrastructure and risk.
+Now I apply that experience to data analytics and BI (business intelligence): Power BI, Excel, Power Query and DAX (Data Analysis Expressions), with a focus on operations, energy, critical infrastructure and risk.
 
 ## Portfolio
 
@@ -13,7 +13,7 @@ Now I apply that experience to data analytics and BI: Power BI, Excel, Power Que
 ## Currently
 
 - Microsoft Power BI Data Analyst and Google Cybersecurity training (Coursera)
-- Interested in operations / energy analytics, OT and critical-infrastructure risk, and corporate intelligence
+- Interested in operations / energy analytics, OT (operational technology) and critical-infrastructure risk, and corporate intelligence
 
 ## Contact
 
