@@ -9,6 +9,7 @@ Now I apply that experience to data analytics and BI (business intelligence): Po
 ## Portfolio
 
 - **Adventure Works sales dashboard (Power BI)** — executive dashboard on Microsoft course training data: sales by category, trend and order status. Key finding: cancelled orders are $30,900 (20.9% of gross order value, after removing duplicate Order ID rows) and almost all of them are Road Bikes, which changes the category ranking once cancellations are excluded.
+- **Sabotage against infrastructure in Europe (Power BI)** — risk analysis of 166 recorded incidents since 2022, separated by attribution tier: 44 confirmed (court verdict, charges or official state attribution) and 122 context cases. Key finding: confirmed incidents jumped in 2024 (20 of 44), defence logistics is the main target (21 of 44), and only 4 cases ended with a court verdict. Includes an Italy and NIS2 (EU Network and Information Security Directive 2) view. https://github.com/OleksiiKonovalov-hub/europe-infrastructure-sabotage-risk-powerbi
 
 ## Currently
 
